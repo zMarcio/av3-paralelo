@@ -1,0 +1,13 @@
+Data: 2026-11-29T15:25:13
+SO: Linux 7.3.4-100.fc43.x86_64 amd64
+CPU: 12th Gen Intel(R) Core(TM) i5-1235U
+Núcleos lógicos (availableProcessors): 12
+JVM: OpenJDK 64-Bit Server VM 25.0.5
+Heap máx.: 3072 MB
+OpenCL: Intel(R) Iris(R) Xe Graphics (GPU), work-group máx. 512, setup 47.5 ms
+Amostras medidas por configuração: 10 (aquecimento descartado: 3)
+Conjunto Dracula (original): 881,021 caracteres
+Conjunto MobyDick (original): 1,260,539 caracteres
+Conjunto DonQuixote (original): 2,168,073 caracteres
+Conjunto Todos_x1 (sintetico): 4,309,636 caracteres
+Conjunto Todos_x10 (sintetico): 43,096,360 caracteres

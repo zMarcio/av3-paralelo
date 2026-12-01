@@ -1,0 +1,5 @@
+bin/
+*.class
+*.zip
+/jocl-2.0.4.jar
+README.pdf
